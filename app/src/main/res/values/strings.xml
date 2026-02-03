@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CalSnap</string>
+    <string name="open_camera">Open Camera</string>
+    <string name="open_gallery">Open Gallery</string>
+    <string name="selected_image">Selected Image</string>
+    <string name="scanning">Scanning...</string>
+    <string name="error_message">An error occurred</string>
+    <string name="gallery">Gallery</string>
+    <string name="select_an_image">Select an image to start scanning.</string>
+    <string name="back">Back</string>
+    <string name="voucher">Subscription</string>
+
+    <!-- Topbar -->
+    <string name="title_scan_calendar">Scan Calendar</string>
+    <string name="title_add_calendar">Add to calendar</string>
+
+    <!-- Calendar Form -->
+    <plurals name="events_to_create">
+        <item quantity="one">%d event will be created</item>
+        <item quantity="other">%d events will be created</item>
+    </plurals>
+    <string name="form_title">Title (optional)</string>
+    <string name="form_description">Description (optional)</string>
+    <string name="event_color">Event color</string>
+    <string name="use_voucher">Use subscription</string>
+    <string name="voucher_index">Subscription index</string>
+    <string name="calendar">Calendar</string>
+
+</resources>

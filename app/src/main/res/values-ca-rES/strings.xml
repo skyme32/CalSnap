@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">CalSnap</string>
+    <string name="open_camera">Obrir Càmera</string>
+    <string name="open_gallery">Obrir Galeria</string>
+    <string name="selected_image">Imatge seleccionada</string>
+    <string name="scanning">Escanejant…</string>
+    <string name="error_message">S\'ha produït un error</string>
+    <string name="gallery">Galeria</string>
+    <string name="select_an_image">Selecciona una imatge per començar a escanejar.</string>
+    <string name="back">Afegir al calendari</string>
+    <string name="voucher">Abonament</string>
+
+    <!-- Topbar -->
+    <string name="title_scan_calendar">Escaneja Agenda</string>
+    <string name="title_add_calendar">Afegir al calendari</string>
+
+    <!-- Calendar Form -->
+    <plurals name="events_to_create">
+        <item quantity="one">Es crearà %d esdeveniment</item>
+        <item quantity="other">Es crearan %d esdeveniments</item>
+        <item quantity="many">Es crearan %d esdeveniments</item>
+    </plurals>
+    <string name="form_title">Títol (opcional)</string>
+    <string name="form_description">Descripció (opcional)</string>
+    <string name="event_color">Color de l\'esdeveniment</string>
+    <string name="use_voucher">Usar abonament</string>
+    <string name="voucher_index">Índex de l\'abonament</string>
+    <string name="calendar">Calendari</string>
+</resources>
